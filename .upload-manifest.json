@@ -3019,6 +3019,7 @@
   "perps/io/MU/logo.svg": "dcde1d9b145f9f49367fc13e72bf73250ca250af6b500fcadcccb7c339d0f933",
   "perps/io/NBIS/logo.svg": "066e545f04c7d6543a9298172f6538c6fb136163357c3712498330f2bf39def7",
   "perps/io/NVDA/logo.svg": "0e441484415fc1982d1405bc1c7e471485274c3ac77144ec277985677bf113a2",
+  "perps/io/NVDL/logo.svg": "0e441484415fc1982d1405bc1c7e471485274c3ac77144ec277985677bf113a2",
   "perps/io/OAI/logo.svg": "218e66b0d2f7fe439f83cc97a87cd7b4c3c8b97a938351bf3204222dba765415",
   "perps/io/PRL/logo.png": "d7b93fb9c13a7dc93ec63a8adfbc8bf72c2d1984ee63e5145f6f0765f14dd12c",
   "perps/io/SKHX/logo.svg": "8e6ff4edbc8a696259b1370db1ecf65e00df364a2c3c6ae08dc10216bb2f75e7",
@@ -3064,6 +3065,7 @@
   "perps/para/TREAD/logo.svg": "a66b5e61c764fbc3e7278ab89f8ec636ff3487a56bf70cee7cac829c5962f738",
   "perps/para/TTWO/logo.svg": "8d1968b532b25af9e21dbce254176e3719ee5222d5c165bed0d0d0a3a6094430",
   "perps/para/UNITREE/logo.svg": "98f2e56e2a0ad13e350e1d63fe1219de4729765f15864cd7274adb0e874c3c7b",
+  "perps/para/VAR/logo.png": "00392b5244e69e7210722a64d179ccc207ad4f0b2bcaf47f226d6530a79554c7",
   "perps/para/VST/logo.svg": "eb460ce93e77bd5e644c5b3e4a2d63f3e3be37c1ffba147dbe6d01a1935c0211",
   "perps/xyz/ARM/logo.svg": "8076951c97850e26cf878d57776ed6b6377804c6d86ae94f6ed8b3333fa17fdb",
   "perps/xyz/AVGO/logo.svg": "d799ca16814313967a09979ed7b5d8752d1ed67d37ca4dc7620e53e2a68dbb19",
@@ -3093,5 +3095,5 @@
   "perps/xyz/TTWO/logo.svg": "8d1968b532b25af9e21dbce254176e3719ee5222d5c165bed0d0d0a3a6094430",
   "perps/xyz/URNM/logo.svg": "da9588ab26aa4fbc87daf6ffc8d5ec4d7000ca3b2d44c5fedaaf2f5b6cdecadb",
   "perps/xyz/XBI/logo.svg": "4f14c08c625287709bd304ed24dc585e2e6d5086cb25b6c9b0170465a5a67424",
-  "perpslist.json": "3122e51b6964df956ef64b6bbfe93e23186d92010462cc682da50628734e6565"
+  "perpslist.json": "53907275003f9150e856cbd2461c09a23a57e446fe1f1250061591f5761c6cc3"
 }
