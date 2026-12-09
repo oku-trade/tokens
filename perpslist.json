@@ -317,6 +317,10 @@
   ],
   "xyz": [
     [
+      "APP",
+      "https://cdn.oku.trade/perps/xyz/APP/logo.svg"
+    ],
+    [
       "ARM",
       "https://cdn.oku.trade/perps/xyz/ARM/logo.svg"
     ],
@@ -339,6 +343,10 @@
     [
       "BOT",
       "https://cdn.oku.trade/perps/xyz/BOT/logo.svg"
+    ],
+    [
+      "COHR",
+      "https://cdn.oku.trade/perps/xyz/COHR/logo.svg"
     ],
     [
       "COPPER",
@@ -411,6 +419,10 @@
     [
       "SOXS",
       "https://cdn.oku.trade/perps/xyz/SOXS/logo.png"
+    ],
+    [
+      "STX",
+      "https://cdn.oku.trade/perps/xyz/STX/logo.svg"
     ],
     [
       "TQQQ",
