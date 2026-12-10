@@ -317,6 +317,10 @@
   ],
   "xyz": [
     [
+      "ACN",
+      "https://cdn.oku.trade/perps/xyz/ACN/logo.svg"
+    ],
+    [
       "APP",
       "https://cdn.oku.trade/perps/xyz/APP/logo.svg"
     ],
