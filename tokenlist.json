@@ -1,9 +1,9 @@
 {
   "name": "Oku Token List",
-  "timestamp": "2026-12-13T16:17:20.946Z",
+  "timestamp": "2026-12-15T16:32:31.858Z",
   "version": {
     "major": 49,
-    "minor": 2671,
+    "minor": 2766,
     "patch": 1936
   },
   "tokens": [
@@ -24210,6 +24210,14 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xaa6cccdce193698d33deb9ffd4be74eaa74c4898.png"
     },
     {
+      "address": "0xB2000000000000000000000Cd31253817b36f88a",
+      "name": "QXO, Inc.",
+      "symbol": "QXOc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000000cd31253817b36f88a.png"
+    },
+    {
       "address": "0xB2000000000000000000000d8Ce462E99ee7A47B",
       "name": "Advanced Micro Devices, Inc.",
       "symbol": "AMDc",
@@ -24217,6 +24225,14 @@
       "explorer": "https://basescan.org/token/0xB2000000000000000000000d8Ce462E99ee7A47B",
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000000d8ce462e99ee7a47b.png"
+    },
+    {
+      "address": "0xB2000000000000000000001409f816682b7772b7",
+      "name": "The Simply Good Foods Company",
+      "symbol": "SMPLc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000001409f816682b7772b7.png"
     },
     {
       "address": "0xB20000000000000000000017BB66E9301E913A99",
@@ -24236,6 +24252,30 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000019f6e7c675b73c2e4d.png"
     },
     {
+      "address": "0xB2000000000000000000001AC12227a8aE0Ef3Ac",
+      "name": "Constellation Brands, Inc.",
+      "symbol": "STZc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000001ac12227a8ae0ef3ac.png"
+    },
+    {
+      "address": "0xB2000000000000000000001FaA7Fa5eF4184eDE5",
+      "name": "Harley-Davidson, Inc.",
+      "symbol": "HOGc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000001faa7fa5ef4184ede5.png"
+    },
+    {
+      "address": "0xB2000000000000000000001aaa9010Cd65f82c5E",
+      "name": "Core Scientific, Inc.",
+      "symbol": "CORZc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000001aaa9010cd65f82c5e.png"
+    },
+    {
       "address": "0xB20000000000000000000026215D755356E5043f",
       "name": "Arm Holdings plc",
       "symbol": "ARMc",
@@ -24252,6 +24292,14 @@
       "explorer": "https://basescan.org/token/0xB2000000000000000000003088798F6d0722AaAC",
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000003088798f6d0722aaac.png"
+    },
+    {
+      "address": "0xB200000000000000000000314B9f5F580168766a",
+      "name": "Ouster, Inc.",
+      "symbol": "OUSTc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000314b9f5f580168766a.png"
     },
     {
       "address": "0xB20000000000000000000034975347FF1848AAb9",
@@ -24279,6 +24327,14 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000003958003d801724f9d3.png"
     },
     {
+      "address": "0xB2000000000000000000003E5e2892158e25DD7b",
+      "name": "Boot Barn Holdings, Inc.",
+      "symbol": "BOOTc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000003e5e2892158e25dd7b.png"
+    },
+    {
       "address": "0xB2000000000000000000003e4249C65bd6c037d9",
       "name": "Rivian Automotive, Inc.",
       "symbol": "RIVNc",
@@ -24295,6 +24351,30 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000003ef37a7c863dc1482a.png"
     },
     {
+      "address": "0xB2000000000000000000004161B4168d03841511",
+      "name": "Celsius Holdings, Inc.",
+      "symbol": "CELHc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000004161b4168d03841511.png"
+    },
+    {
+      "address": "0xB2000000000000000000004217B9b4f6f6aCb7B8",
+      "name": "Atlassian Corporation",
+      "symbol": "TEAMc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000004217b9b4f6f6acb7b8.png"
+    },
+    {
+      "address": "0xB20000000000000000000042CBbae483635C3774",
+      "name": "Gartner, Inc.",
+      "symbol": "ITc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000042cbbae483635c3774.png"
+    },
+    {
       "address": "0xB20000000000000000000043a599976181Bcf336",
       "name": "Hims & Hers Health, Inc.",
       "symbol": "HIMSc",
@@ -24304,12 +24384,36 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000043a599976181bcf336.png"
     },
     {
+      "address": "0xB20000000000000000000049d38a179C97E33381",
+      "name": "Amgen Inc.",
+      "symbol": "AMGNc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000049d38a179c97e33381.png"
+    },
+    {
       "address": "0xB2000000000000000000004AFF16039bA04bdFBc",
       "name": "Intel Corporation",
       "symbol": "INTCc",
       "decimals": 8,
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000004aff16039ba04bdfbc.png"
+    },
+    {
+      "address": "0xB2000000000000000000004fc7a0C25178A0D633",
+      "name": "Firefly Aerospace Inc.",
+      "symbol": "FLYc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000004fc7a0c25178a0d633.png"
+    },
+    {
+      "address": "0xB20000000000000000000054a4a3659B55272125",
+      "name": "Intellia Therapeutics, Inc.",
+      "symbol": "NTLAc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000054a4a3659b55272125.png"
     },
     {
       "address": "0xB2000000000000000000005672D78eFF30D24665",
@@ -24329,6 +24433,14 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000005ac674f707e357409c.png"
     },
     {
+      "address": "0xB2000000000000000000005c41b0018612629072",
+      "name": "Krispy Kreme, Inc.",
+      "symbol": "DNUTc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000005c41b0018612629072.png"
+    },
+    {
       "address": "0xB20000000000000000000063376b142C0764B489",
       "name": "Vale S.A.",
       "symbol": "VALEc",
@@ -24346,12 +24458,164 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000006432a3a7991e718dbb.png"
     },
     {
+      "address": "0xB20000000000000000000065F11d53A1e442bB84",
+      "name": "Super Micro Computer, Inc.",
+      "symbol": "SMCIc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000065f11d53a1e442bb84.png"
+    },
+    {
+      "address": "0xB20000000000000000000065ca0F772a5502E976",
+      "name": "Hyperliquid Strategies Inc",
+      "symbol": "PURRc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000065ca0f772a5502e976.png"
+    },
+    {
+      "address": "0xB200000000000000000000674E1325DBdF06B309",
+      "name": "Intuitive Machines, Inc.",
+      "symbol": "LUNRc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000674e1325dbdf06b309.png"
+    },
+    {
+      "address": "0xB200000000000000000000695b10DD3E1B0EA070",
+      "name": "Fluence Energy, Inc.",
+      "symbol": "FLNCc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000695b10dd3e1b0ea070.png"
+    },
+    {
+      "address": "0xB2000000000000000000006BC65AF32d24870A2d",
+      "name": "Teradyne, Inc.",
+      "symbol": "TERc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000006bc65af32d24870a2d.png"
+    },
+    {
+      "address": "0xB2000000000000000000006D02167C4864e72bD2",
+      "name": "UiPath, Inc.",
+      "symbol": "PATHc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000006d02167c4864e72bd2.png"
+    },
+    {
+      "address": "0xB2000000000000000000006de7888c3FffD803ac",
+      "name": "Galaxy Digital Inc.",
+      "symbol": "GLXYc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000006de7888c3fffd803ac.png"
+    },
+    {
+      "address": "0xB20000000000000000000076A288B15B61Ec78F6",
+      "name": "Zscaler, Inc.",
+      "symbol": "ZSc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000076a288b15b61ec78f6.png"
+    },
+    {
+      "address": "0xB20000000000000000000077D13D6c79B6C11c5A",
+      "name": "ImmunityBio, Inc.",
+      "symbol": "IBRXc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000077d13d6c79b6c11c5a.png"
+    },
+    {
       "address": "0xB20000000000000000000079DC24fe2FBD09110f",
       "name": "Vistra Corp.",
       "symbol": "VSTc",
       "decimals": 8,
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000079dc24fe2fbd09110f.png"
+    },
+    {
+      "address": "0xB2000000000000000000007A8a3Ab2d3b319036D",
+      "name": "Upstart Holdings, Inc.",
+      "symbol": "UPSTc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000007a8a3ab2d3b319036d.png"
+    },
+    {
+      "address": "0xB2000000000000000000007a90b2D9Ed101035A8",
+      "name": "Enphase Energy, Inc.",
+      "symbol": "ENPHc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000007a90b2d9ed101035a8.png"
+    },
+    {
+      "address": "0xB200000000000000000000808E9CCA9ED8e4Da61",
+      "name": "Brinker International, Inc.",
+      "symbol": "EATc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000808e9cca9ed8e4da61.png"
+    },
+    {
+      "address": "0xB2000000000000000000008258e8647CEa5F4A19",
+      "name": "Ciena Corporation",
+      "symbol": "CIENc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000008258e8647cea5f4a19.png"
+    },
+    {
+      "address": "0xB20000000000000000000086ffFb23cBfbb1F1D8",
+      "name": "MongoDB, Inc.",
+      "symbol": "MDBc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000086fffb23cbfbb1f1d8.png"
+    },
+    {
+      "address": "0xB2000000000000000000008C06c1B3E7590ac982",
+      "name": "Corning Incorporated",
+      "symbol": "GLWc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000008c06c1b3e7590ac982.png"
+    },
+    {
+      "address": "0xB2000000000000000000008Df9Bc22Db1d7dA2a5",
+      "name": "Wolfspeed, Inc.",
+      "symbol": "WOLFc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000008df9bc22db1d7da2a5.png"
+    },
+    {
+      "address": "0xB2000000000000000000008baF7bb82e4C37743f",
+      "name": "The Trade Desk, Inc.",
+      "symbol": "TTDc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000008baf7bb82e4c37743f.png"
+    },
+    {
+      "address": "0xB2000000000000000000009188EDFd2FCc8cc81e",
+      "name": "Oklo Inc.",
+      "symbol": "OKLOc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000009188edfd2fcc8cc81e.png"
+    },
+    {
+      "address": "0xB200000000000000000000964b7F3f335d7e70B5",
+      "name": "Sarepta Therapeutics, Inc.",
+      "symbol": "SRPTc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000964b7f3f335d7e70b5.png"
     },
     {
       "address": "0xB200000000000000000000989dc22D3656717734",
@@ -24362,6 +24626,30 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000989dc22d3656717734.png"
     },
     {
+      "address": "0xB200000000000000000000A1d16a625A68F38811",
+      "name": "Compass, Inc.",
+      "symbol": "COMPc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000a1d16a625a68f38811.png"
+    },
+    {
+      "address": "0xB200000000000000000000A70e43DfF7aCC203B0",
+      "name": "Karman Holdings Inc.",
+      "symbol": "KRMNc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000a70e43dff7acc203b0.png"
+    },
+    {
+      "address": "0xB200000000000000000000A8C925F62e6D194715",
+      "name": "Coherent Corp.",
+      "symbol": "COHRc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000a8c925f62e6d194715.png"
+    },
+    {
       "address": "0xB200000000000000000000Ab99cFa739E253872B",
       "name": "Microsoft Corporation",
       "symbol": "MSFTc",
@@ -24370,12 +24658,44 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000ab99cfa739e253872b.png"
     },
     {
+      "address": "0xB200000000000000000000C6dbAe193C95C4E056",
+      "name": "Plug Power Inc.",
+      "symbol": "PLUGc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000c6dbae193c95c4e056.png"
+    },
+    {
       "address": "0xB200000000000000000000CD7e6b8042cb7c2BB5",
       "name": "AMC Entertainment Holdings, Inc.",
       "symbol": "AMCc",
       "decimals": 8,
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000cd7e6b8042cb7c2bb5.png"
+    },
+    {
+      "address": "0xB200000000000000000000CE4f8fC7ba5cA0359b",
+      "name": "Ford Motor Company",
+      "symbol": "Fc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000ce4f8fc7ba5ca0359b.png"
+    },
+    {
+      "address": "0xB200000000000000000000DBa9e310296C1066C0",
+      "name": "KLA Corporation",
+      "symbol": "KLACc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000dba9e310296c1066c0.png"
+    },
+    {
+      "address": "0xB200000000000000000000E1b0b17fD671771813",
+      "name": "ProPetro Holding Corp.",
+      "symbol": "PUMPc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000e1b0b17fd671771813.png"
     },
     {
       "address": "0xB200000000000000000000E3e784CDF88Df2959d",
@@ -24411,6 +24731,14 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000f111184a74720787e6.png"
     },
     {
+      "address": "0xB200000000000000000000FCD9C2A4Ee4A2B5481",
+      "name": "Emerson Electric Co.",
+      "symbol": "EMRc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000fcd9c2a4ee4a2b5481.png"
+    },
+    {
       "address": "0xB200000000000000000000Fc737aeA6196aB5a4c",
       "name": "Broadcom Inc.",
       "symbol": "AVGOc",
@@ -24426,6 +24754,22 @@
       "decimals": 8,
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000b2e8dba585b1ffb158.png"
+    },
+    {
+      "address": "0xB200000000000000000000b57f99Acec3A7490D0",
+      "name": "Sweetgreen, Inc.",
+      "symbol": "SGc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000b57f99acec3a7490d0.png"
+    },
+    {
+      "address": "0xB200000000000000000000b5e07d13B2D68D60Dd",
+      "name": "Petco Health and Wellness Company, Inc.",
+      "symbol": "WOOFc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000b5e07d13b2d68d60dd.png"
     },
     {
       "address": "0xB200000000000000000000c36ce081Dd09e86cA2",
@@ -24446,6 +24790,30 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000c8a7223510467d8563.png"
     },
     {
+      "address": "0xB200000000000000000000cB6B2f4e33f0471556",
+      "name": "Planet Labs PBC",
+      "symbol": "PLc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000cb6b2f4e33f0471556.png"
+    },
+    {
+      "address": "0xB200000000000000000000cd7dFaef0423F1f103",
+      "name": "Redwire Corporation",
+      "symbol": "RDWc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000cd7dfaef0423f1f103.png"
+    },
+    {
+      "address": "0xB200000000000000000000d8aEccF70906AB125d",
+      "name": "Hewlett Packard Enterprise Company",
+      "symbol": "HPEc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000d8aeccf70906ab125d.png"
+    },
+    {
       "address": "0xB200000000000000000000e215e9B76ecBA02468",
       "name": "Moderna, Inc.",
       "symbol": "MRNAc",
@@ -24453,6 +24821,14 @@
       "explorer": "https://basescan.org/token/0xB200000000000000000000e215e9B76ecBA02468",
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000e215e9b76ecba02468.png"
+    },
+    {
+      "address": "0xB200000000000000000000e6Eb8A05D09d73DAD5",
+      "name": "RTX Corporation",
+      "symbol": "RTXc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000e6eb8a05d09d73dad5.png"
     },
     {
       "address": "0xB200000000000000000000eA2df44A307CaB279C",
@@ -24472,6 +24848,14 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000ec3c4c7395cc609813.png"
     },
     {
+      "address": "0xB200000000000000000000eC622942B76a2d3b21",
+      "name": "ConocoPhillips",
+      "symbol": "COPc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000ec622942b76a2d3b21.png"
+    },
+    {
       "address": "0xB200000000000000000000eDA6C2c6F11E0F838f",
       "name": "Lumentum Holdings Inc",
       "symbol": "LITEc",
@@ -24479,6 +24863,14 @@
       "explorer": "https://basescan.org/token/0xB200000000000000000000eDA6C2c6F11E0F838f",
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000eda6c2c6f11e0f838f.png"
+    },
+    {
+      "address": "0xB200000000000000000000ee6fD7De967ea1A0DC",
+      "name": "National Beverage Corp.",
+      "symbol": "FIZZc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000ee6fd7de967ea1a0dc.png"
     },
     {
       "address": "0xB200000000000000000000f1a0F91e34892E4718",
@@ -24682,12 +25074,44 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb08d4ca999155d71dcb63d897d891b8fa8b29f8b.png"
     },
     {
+      "address": "0xb2000000000000000000000199aE48796c61909e",
+      "name": "Six Flags Entertainment Corporation",
+      "symbol": "FUNc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000000199ae48796c61909e.png"
+    },
+    {
       "address": "0xb20000000000000000000006f910a0e7BBD3c168",
       "name": "AppLovin Corporation",
       "symbol": "APPc",
       "decimals": 8,
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000006f910a0e7bbd3c168.png"
+    },
+    {
+      "address": "0xb2000000000000000000000F28146Eb28ea2835B",
+      "name": "RUM Group Inc.",
+      "symbol": "RUMc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000000f28146eb28ea2835b.png"
+    },
+    {
+      "address": "0xb2000000000000000000000d46361d597f543d06",
+      "name": "D-Wave Quantum Inc.",
+      "symbol": "QBTSc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000000d46361d597f543d06.png"
+    },
+    {
+      "address": "0xb20000000000000000000011b20aebe0Bd567F1c",
+      "name": "Planet Fitness, Inc.",
+      "symbol": "PLNTc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000011b20aebe0bd567f1c.png"
     },
     {
       "address": "0xb20000000000000000000016e38FD364d271Ba28",
@@ -24716,6 +25140,22 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000187f7071d6e321a7d2.png"
     },
     {
+      "address": "0xb20000000000000000000019641B253b3e2c8A24",
+      "name": "Abercrombie & Fitch Co.",
+      "symbol": "ANFc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000019641b253b3e2c8a24.png"
+    },
+    {
+      "address": "0xb2000000000000000000001b6e407239EB31EDCf",
+      "name": "CAVA Group, Inc.",
+      "symbol": "CAVAc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000001b6e407239eb31edcf.png"
+    },
+    {
       "address": "0xb2000000000000000000001e800a7f5189430cD0",
       "name": "Tesla Inc.",
       "symbol": "TSLAc",
@@ -24741,6 +25181,38 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000241fe94fe97fcbf034.png"
     },
     {
+      "address": "0xb200000000000000000000252C42b75F49DacF59",
+      "name": "Rockwell Automation, Inc.",
+      "symbol": "ROKc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000252c42b75f49dacf59.png"
+    },
+    {
+      "address": "0xb2000000000000000000002570652530A5E0F771",
+      "name": "Okta, Inc.",
+      "symbol": "OKTAc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000002570652530a5e0f771.png"
+    },
+    {
+      "address": "0xb2000000000000000000002C8b0e3d7Ff26f81a0",
+      "name": "Amkor Technology, Inc.",
+      "symbol": "AMKRc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000002c8b0e3d7ff26f81a0.png"
+    },
+    {
+      "address": "0xb2000000000000000000002C99976e240eD773E6",
+      "name": "Datadog, Inc.",
+      "symbol": "DDOGc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000002c99976e240ed773e6.png"
+    },
+    {
       "address": "0xb2000000000000000000002D0BA3164cc74f58B7",
       "name": "Alphabet Inc.",
       "symbol": "GOOGLc",
@@ -24758,6 +25230,14 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000002d2b5dc53c61f1ba06.png"
     },
     {
+      "address": "0xb2000000000000000000002a0EC8F8861cE98983",
+      "name": "Navitas Semiconductor Corporation",
+      "symbol": "NVTSc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000002a0ec8f8861ce98983.png"
+    },
+    {
       "address": "0xb200000000000000000000347AFbA223D7B6b63C",
       "name": "Oracle Corporation",
       "symbol": "ORCLc",
@@ -24767,12 +25247,44 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000347afba223d7b6b63c.png"
     },
     {
+      "address": "0xb2000000000000000000003963C3bEAA3eba9bfc",
+      "name": "Quantinuum Inc.",
+      "symbol": "QNTc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000003963c3beaa3eba9bfc.png"
+    },
+    {
       "address": "0xb200000000000000000000397293Cb8cda9a10c5",
       "name": "Sandisk Corporation",
       "symbol": "SNDKc",
       "decimals": 8,
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000397293cb8cda9a10c5.png"
+    },
+    {
+      "address": "0xb2000000000000000000003F265aB1f74Dd89AC0",
+      "name": "Snap Inc.",
+      "symbol": "SNAPc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000003f265ab1f74dd89ac0.png"
+    },
+    {
+      "address": "0xb2000000000000000000003FE90a64263B7F9E74",
+      "name": "Smith & Wesson Brands, Inc.",
+      "symbol": "SWBIc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000003fe90a64263b7f9e74.png"
+    },
+    {
+      "address": "0xb2000000000000000000003Fa80315bFd87eFed8",
+      "name": "Figma, Inc.",
+      "symbol": "FIGc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000003fa80315bfd87efed8.png"
     },
     {
       "address": "0xb200000000000000000000428E3a3eebBb20692B",
@@ -24791,12 +25303,68 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000450ad3abe5d4846c6e.png"
     },
     {
+      "address": "0xb200000000000000000000476C5a355AbE1a2794",
+      "name": "Astera Labs, Inc.",
+      "symbol": "ALABc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000476c5a355abe1a2794.png"
+    },
+    {
       "address": "0xb2000000000000000000004884b426556b92883d",
       "name": "Strategy Inc.",
       "symbol": "MSTRc",
       "decimals": 8,
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000004884b426556b92883d.png"
+    },
+    {
+      "address": "0xb2000000000000000000004F13a2441D3C82eE54",
+      "name": "Voyager Technologies, Inc.",
+      "symbol": "VOYGc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000004f13a2441d3c82ee54.png"
+    },
+    {
+      "address": "0xb2000000000000000000004cc3E96cEb78541d33",
+      "name": "Axon Enterprise, Inc.",
+      "symbol": "AXONc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000004cc3e96ceb78541d33.png"
+    },
+    {
+      "address": "0xb200000000000000000000501Ef81F911eB57656",
+      "name": "Recursion Pharmaceuticals, Inc.",
+      "symbol": "RXRXc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000501ef81f911eb57656.png"
+    },
+    {
+      "address": "0xb20000000000000000000050fE6d1Ef35B02E8fD",
+      "name": "Dell Technologies Inc.",
+      "symbol": "DELLc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000050fe6d1ef35b02e8fd.png"
+    },
+    {
+      "address": "0xb200000000000000000000559eC0BEdaacf436eA",
+      "name": "Sharplink, Inc.",
+      "symbol": "SBETc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000559ec0bedaacf436ea.png"
+    },
+    {
+      "address": "0xb20000000000000000000055e63C4c1cDC6b7A36",
+      "name": "Clover Health Investments, Corp.",
+      "symbol": "CLOVc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000055e63c4c1cdc6b7a36.png"
     },
     {
       "address": "0xb20000000000000000000058B8c947e44011dFE6",
@@ -24808,6 +25376,14 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000058b8c947e44011dfe6.png"
     },
     {
+      "address": "0xb2000000000000000000005A41bef59807119850",
+      "name": "Figure Technology Solutions, Inc.",
+      "symbol": "FIGRc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000005a41bef59807119850.png"
+    },
+    {
       "address": "0xb2000000000000000000005BCdE0a6926919FEF9",
       "name": "Monster Beverage Corporation",
       "symbol": "MNSTc",
@@ -24816,12 +25392,36 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000005bcde0a6926919fef9.png"
     },
     {
+      "address": "0xb200000000000000000000613C15F118DF2b189B",
+      "name": "YETI Holdings, Inc.",
+      "symbol": "YETIc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000613c15f118df2b189b.png"
+    },
+    {
+      "address": "0xb2000000000000000000006377b3C06A3e3e9ae5",
+      "name": "Regeneron Pharmaceuticals, Inc.",
+      "symbol": "REGNc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000006377b3c06a3e3e9ae5.png"
+    },
+    {
       "address": "0xb20000000000000000000066242d4067724cB7A1",
       "name": "Reddit, Inc.",
       "symbol": "RDDTc",
       "decimals": 8,
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000066242d4067724cb7a1.png"
+    },
+    {
+      "address": "0xb20000000000000000000068987dacde1dB79Cd4",
+      "name": "Papa John’s International, Inc.",
+      "symbol": "PZZAc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000068987dacde1db79cd4.png"
     },
     {
       "address": "0xb2000000000000000000006F944897540579D3f2",
@@ -24842,12 +25442,28 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000720133eedf525f93e2.png"
     },
     {
+      "address": "0xb20000000000000000000072B5C2B2D18Ee8A2a5",
+      "name": "C3.ai, Inc.",
+      "symbol": "AIc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000072b5c2b2d18ee8a2a5.png"
+    },
+    {
       "address": "0xb20000000000000000000078ee7ce2fE4908108C",
       "name": "NVIDIA Corporation",
       "symbol": "NVDAc",
       "decimals": 8,
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000078ee7ce2fe4908108c.png"
+    },
+    {
+      "address": "0xb2000000000000000000007Cbdf8fa3861E51721",
+      "name": "Applied Digital Corporation",
+      "symbol": "APLDc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000007cbdf8fa3861e51721.png"
     },
     {
       "address": "0xb2000000000000000000007b9fcbd005511aCBd5",
@@ -24867,6 +25483,22 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000007d16372840df4dabbe.png"
     },
     {
+      "address": "0xb200000000000000000000879A74C76C73a27d71",
+      "name": "Under Armour, Inc.",
+      "symbol": "UAAc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000879a74c76c73a27d71.png"
+    },
+    {
+      "address": "0xb20000000000000000000089BC72C3E637a02AdB",
+      "name": "Wayfair Inc.",
+      "symbol": "Wc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000089bc72c3e637a02adb.png"
+    },
+    {
       "address": "0xb2000000000000000000008D5328e9208773dC58",
       "name": "Novo Nordisk A/S",
       "symbol": "NVOc",
@@ -24874,6 +25506,14 @@
       "explorer": "https://basescan.org/token/0xb2000000000000000000008D5328e9208773dC58",
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000008d5328e9208773dc58.png"
+    },
+    {
+      "address": "0xb2000000000000000000008a494D531D88cF55d6",
+      "name": "Archer Aviation Inc.",
+      "symbol": "ACHRc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000008a494d531d88cf55d6.png"
     },
     {
       "address": "0xb2000000000000000000008bC8786B856E61707C",
@@ -24901,12 +25541,52 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb20000000000000000000090658e3f9b29e2f5c2.png"
     },
     {
+      "address": "0xb200000000000000000000978546Fe604b8dcbC6",
+      "name": "NuScale Power Corporation",
+      "symbol": "SMRc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000978546fe604b8dcbc6.png"
+    },
+    {
+      "address": "0xb200000000000000000000979eF4Dd6A001b58b1",
+      "name": "Viking Therapeutics, Inc.",
+      "symbol": "VKTXc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000979ef4dd6a001b58b1.png"
+    },
+    {
+      "address": "0xb2000000000000000000009C1A6794874DdAb197",
+      "name": "Applied Materials, Inc.",
+      "symbol": "AMATc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb2000000000000000000009c1a6794874ddab197.png"
+    },
+    {
+      "address": "0xb200000000000000000000C22fFF2785Bb27b39A",
+      "name": "Rigetti Computing, Inc.",
+      "symbol": "RGTIc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000c22fff2785bb27b39a.png"
+    },
+    {
       "address": "0xb200000000000000000000C2e324d24d7eEcd1fb",
       "name": "Apple Inc.",
       "symbol": "AAPLc",
       "decimals": 8,
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000c2e324d24d7eecd1fb.png"
+    },
+    {
+      "address": "0xb200000000000000000000C3dE197eAC6faA1e64",
+      "name": "Starbucks Corporation",
+      "symbol": "SBUXc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000c3de197eac6faa1e64.png"
     },
     {
       "address": "0xb200000000000000000000D61eFD9F54A23ef9eB",
@@ -24916,6 +25596,14 @@
       "explorer": "https://basescan.org/token/0xb200000000000000000000D61eFD9F54A23ef9eB",
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000d61efd9f54a23ef9eb.png"
+    },
+    {
+      "address": "0xb200000000000000000000Da9874B62B55e791b5",
+      "name": "Constellation Energy Corporation",
+      "symbol": "CEGc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000da9874b62b55e791b5.png"
     },
     {
       "address": "0xb200000000000000000000F6b0417af5F52341FC",
@@ -24953,6 +25641,46 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000a26326a922ffa87f6c.png"
     },
     {
+      "address": "0xb200000000000000000000a63E35E673e3776B88",
+      "name": "Eastman Kodak Company",
+      "symbol": "KODKc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000a63e35e673e3776b88.png"
+    },
+    {
+      "address": "0xb200000000000000000000b1b9200405Fb52A8cF",
+      "name": "Sunrun Inc.",
+      "symbol": "RUNc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000b1b9200405fb52a8cf.png"
+    },
+    {
+      "address": "0xb200000000000000000000b387255897C96fA9B1",
+      "name": "Infleqtion, Inc.",
+      "symbol": "INFQc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000b387255897c96fa9b1.png"
+    },
+    {
+      "address": "0xb200000000000000000000bD938fa95e3E20c5A1",
+      "name": "QuantumScape Corporation",
+      "symbol": "QSc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000bd938fa95e3e20c5a1.png"
+    },
+    {
+      "address": "0xb200000000000000000000bf75A42183508f2614",
+      "name": "Cleveland-Cliffs Inc.",
+      "symbol": "CLFc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000bf75a42183508f2614.png"
+    },
+    {
       "address": "0xb200000000000000000000c367d37d07150182A2",
       "name": "UnitedHealth Group Incorporated",
       "symbol": "UNHc",
@@ -24961,12 +25689,28 @@
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000c367d37d07150182a2.png"
     },
     {
+      "address": "0xb200000000000000000000c715439d0CC5A8c67d",
+      "name": "Target Corporation",
+      "symbol": "TGTc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000c715439d0cc5a8c67d.png"
+    },
+    {
       "address": "0xb200000000000000000000c85a31389D71F3ecfb",
       "name": "Coinbase Global Inc.",
       "symbol": "COINc",
       "decimals": 8,
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000c85a31389d71f3ecfb.png"
+    },
+    {
+      "address": "0xb200000000000000000000cF62D7125cC77D2F96",
+      "name": "Aurora Innovation, Inc.",
+      "symbol": "AURc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000cf62d7125cc77d2f96.png"
     },
     {
       "address": "0xb200000000000000000000ca7C6D1438e7245eb6",
@@ -24985,6 +25729,14 @@
       "explorer": "https://basescan.org/token/0xb200000000000000000000cf36D05963A3E2205c",
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000cf36d05963a3e2205c.png"
+    },
+    {
+      "address": "0xb200000000000000000000d033253ABB1104107b",
+      "name": "Tempus AI, Inc.",
+      "symbol": "TEMc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000d033253abb1104107b.png"
     },
     {
       "address": "0xb200000000000000000000d2b7D9aeE52F6C6BEf",
@@ -25053,6 +25805,14 @@
       "explorer": "https://basescan.org/token/0xb200000000000000000000f3049F4aa834b23b64",
       "chainId": 8453,
       "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000f3049f4aa834b23b64.png"
+    },
+    {
+      "address": "0xb200000000000000000000fbC17101E786511A5E",
+      "name": "Hycroft Mining Holding Corporation",
+      "symbol": "HYMCc",
+      "decimals": 8,
+      "chainId": 8453,
+      "logoURI": "https://cdn.oku.trade/logos/8453/0xb200000000000000000000fbc17101e786511a5e.png"
     },
     {
       "address": "0xb290b4612Ad0374CE5Ab16465194Ca5954FCcD60",
