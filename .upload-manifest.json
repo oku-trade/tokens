@@ -3112,6 +3112,7 @@
   "perps/io/INTC/logo.svg": "84e7a06a26bba1add5b935cda33edfbfba5b063772e9cda93b4749a4effae73b",
   "perps/io/IONQ/logo.svg": "2f33e0703a642e51853a720ba1b545301f4a84ab1bd10cbb761071c6e50eaf6c",
   "perps/io/META/logo.svg": "fc56dc3be4aa640295b51d54c9a83a945eb3685215679053849a45aae23e1153",
+  "perps/io/MSFT/logo.svg": "8f30ec9dd51b9226cbdeb7e9507545304e99f21ffac1e664df4bce90ecb42314",
   "perps/io/MU/logo.svg": "dcde1d9b145f9f49367fc13e72bf73250ca250af6b500fcadcccb7c339d0f933",
   "perps/io/NBIS/logo.svg": "066e545f04c7d6543a9298172f6538c6fb136163357c3712498330f2bf39def7",
   "perps/io/NVDA/logo.svg": "0e441484415fc1982d1405bc1c7e471485274c3ac77144ec277985677bf113a2",
@@ -3123,6 +3124,7 @@
   "perps/io/SOXL/logo.svg": "ee41bd35238b11937662e6521c6f5892bb1fa29323886061461872a6157a8111",
   "perps/io/SOXS/logo.png": "77939c8ed1fa1ef7a4f0998f19512cafaf6ec471d289489efd783563d9cf48ed",
   "perps/io/TCNT/logo.png": "1d8ed408dc0a3469f35450bd766a32ded46ae2d9dd909d40def09f0d8f60b2f1",
+  "perps/io/U/logo.svg": "93da60121c9bd203df3bd2942f6a58ba8378d7010c3a2ddd36afa202ecaadcb1",
   "perps/io/XIAOMI/logo.svg": "c8efa9c9d3074a62134a3e084ecd7d71b4b72ce24c7cfe137928108c8fc04b44",
   "perps/mkts/BVIV/logo.svg": "0628d84301c30b7d8d5fafccd90e65a78873cad8cdd397e19c86b1dfc3565634",
   "perps/mkts/IWM/logo.png": "68dd3921b763c662d41cf127009295f865f01c91cc45c593bd14d005cadcdae9",
@@ -3203,5 +3205,5 @@
   "perps/xyz/URNM/logo.svg": "da9588ab26aa4fbc87daf6ffc8d5ec4d7000ca3b2d44c5fedaaf2f5b6cdecadb",
   "perps/xyz/WULF/logo.svg": "b39bff7a488a41ee15d590d33f981b81b83e69c148a2946e70a5a2573319549f",
   "perps/xyz/XBI/logo.svg": "4f14c08c625287709bd304ed24dc585e2e6d5086cb25b6c9b0170465a5a67424",
-  "perpslist.json": "6799c3734ae01ad9ab335cbcb78c1edf6467fe5ff84140d2dafebb0898001bbc"
+  "perpslist.json": "1082b109991d8f51aa72c0b2e4162aabc0f45be6e6d9ae075cf89a1adba54847"
 }
