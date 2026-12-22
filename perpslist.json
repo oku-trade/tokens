@@ -369,6 +369,10 @@
       "https://cdn.oku.trade/perps/xyz/BOT/logo.svg"
     ],
     [
+      "CBRS",
+      "https://cdn.oku.trade/perps/xyz/CBRS/logo.svg"
+    ],
+    [
       "COHR",
       "https://cdn.oku.trade/perps/xyz/COHR/logo.svg"
     ],
@@ -401,12 +405,20 @@
       "https://cdn.oku.trade/perps/xyz/IREN/logo.svg"
     ],
     [
+      "KR200",
+      "https://cdn.oku.trade/perps/xyz/KR200/logo.svg"
+    ],
+    [
       "KRE",
       "https://cdn.oku.trade/perps/xyz/KRE/logo.svg"
     ],
     [
       "KSTR",
       "https://cdn.oku.trade/perps/xyz/KSTR/logo.svg"
+    ],
+    [
+      "META",
+      "https://cdn.oku.trade/perps/xyz/META/logo.svg"
     ],
     [
       "MRNA",
@@ -461,6 +473,10 @@
       "https://cdn.oku.trade/perps/xyz/SOXS/logo.png"
     ],
     [
+      "SP500",
+      "https://cdn.oku.trade/perps/xyz/SP500/logo.svg"
+    ],
+    [
       "STX",
       "https://cdn.oku.trade/perps/xyz/STX/logo.svg"
     ],
@@ -471,6 +487,10 @@
     [
       "TTWO",
       "https://cdn.oku.trade/perps/xyz/TTWO/logo.svg"
+    ],
+    [
+      "UNITREE",
+      "https://cdn.oku.trade/perps/xyz/UNITREE/logo.svg"
     ],
     [
       "URNM",
