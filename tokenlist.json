@@ -1,9 +1,9 @@
 {
   "name": "Oku Token List",
-  "timestamp": "2026-12-22T16:03:33.853Z",
+  "timestamp": "2026-12-28T18:11:29.369Z",
   "version": {
     "major": 49,
-    "minor": 2766,
+    "minor": 2767,
     "patch": 1936
   },
   "tokens": [
@@ -12521,6 +12521,15 @@
       "explorer": "https://arbiscan.io/token/0x82a78fc2e09ff0d65d589b771be6282064875b25",
       "chainId": 42161,
       "logoURI": "https://cdn.oku.trade/logos/42161/0x82a78fc2e09ff0d65d589b771be6282064875b25.png"
+    },
+    {
+      "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+      "name": "Wrapped Ether",
+      "symbol": "WETH",
+      "decimals": 18,
+      "explorer": "https://arbiscan.io/token/0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+      "chainId": 42161,
+      "logoURI": "https://cdn.oku.trade/logos/42161/0x82af49447d8a07e3bd95bd0d56f35241523fbab1.png"
     },
     {
       "address": "0x82caf72f8D27EDAe0F6214ed7a974C5587F637c7",

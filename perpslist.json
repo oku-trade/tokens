@@ -71,8 +71,16 @@
       "https://cdn.oku.trade/perps/io/AMD/logo.svg"
     ],
     [
+      "ANDURIL",
+      "https://cdn.oku.trade/perps/io/ANDURIL/logo.png"
+    ],
+    [
       "ANTH",
       "https://cdn.oku.trade/perps/io/ANTH/logo.svg"
+    ],
+    [
+      "BA",
+      "https://cdn.oku.trade/perps/io/BA/logo.svg"
     ],
     [
       "CRCL",
@@ -103,6 +111,18 @@
       "https://cdn.oku.trade/perps/io/IONQ/logo.svg"
     ],
     [
+      "KLSH",
+      "https://cdn.oku.trade/perps/io/KLSH/logo.png"
+    ],
+    [
+      "KRAK",
+      "https://cdn.oku.trade/perps/io/KRAK/logo.svg"
+    ],
+    [
+      "LMT",
+      "https://cdn.oku.trade/perps/io/LMT/logo.svg"
+    ],
+    [
       "META",
       "https://cdn.oku.trade/perps/io/META/logo.svg"
     ],
@@ -131,6 +151,10 @@
       "https://cdn.oku.trade/perps/io/OAI/logo.svg"
     ],
     [
+      "POLY",
+      "https://cdn.oku.trade/perps/io/POLY/logo.png"
+    ],
+    [
       "PRL",
       "https://cdn.oku.trade/perps/io/PRL/logo.png"
     ],
@@ -153,6 +177,10 @@
     [
       "TCNT",
       "https://cdn.oku.trade/perps/io/TCNT/logo.png"
+    ],
+    [
+      "TSLA",
+      "https://cdn.oku.trade/perps/io/TSLA/logo.svg"
     ],
     [
       "U",
@@ -341,6 +369,18 @@
       "https://cdn.oku.trade/perps/xyz/ACN/logo.svg"
     ],
     [
+      "ADVANTEST",
+      "https://cdn.oku.trade/perps/xyz/ADVANTEST/logo.png"
+    ],
+    [
+      "AMEC",
+      "https://cdn.oku.trade/perps/xyz/AMEC/logo.png"
+    ],
+    [
+      "ANDURIL",
+      "https://cdn.oku.trade/perps/xyz/ANDURIL/logo.png"
+    ],
+    [
       "APP",
       "https://cdn.oku.trade/perps/xyz/APP/logo.svg"
     ],
@@ -401,12 +441,24 @@
       "https://cdn.oku.trade/perps/xyz/GIGADEV/logo.svg"
     ],
     [
+      "IBIDEN",
+      "https://cdn.oku.trade/perps/xyz/IBIDEN/logo.png"
+    ],
+    [
       "IREN",
       "https://cdn.oku.trade/perps/xyz/IREN/logo.svg"
     ],
     [
+      "KALSHI",
+      "https://cdn.oku.trade/perps/xyz/KALSHI/logo.png"
+    ],
+    [
       "KR200",
       "https://cdn.oku.trade/perps/xyz/KR200/logo.svg"
+    ],
+    [
+      "KRAKEN",
+      "https://cdn.oku.trade/perps/xyz/KRAKEN/logo.svg"
     ],
     [
       "KRE",
@@ -415,6 +467,10 @@
     [
       "KSTR",
       "https://cdn.oku.trade/perps/xyz/KSTR/logo.svg"
+    ],
+    [
+      "MELI",
+      "https://cdn.oku.trade/perps/xyz/MELI/logo.svg"
     ],
     [
       "META",
@@ -437,8 +493,20 @@
       "https://cdn.oku.trade/perps/xyz/NET/logo.svg"
     ],
     [
+      "NU",
+      "https://cdn.oku.trade/perps/xyz/NU/logo.svg"
+    ],
+    [
+      "OPENAI",
+      "https://cdn.oku.trade/perps/xyz/OPENAI/logo.svg"
+    ],
+    [
       "PANW",
       "https://cdn.oku.trade/perps/xyz/PANW/logo.svg"
+    ],
+    [
+      "POLY",
+      "https://cdn.oku.trade/perps/xyz/POLY/logo.png"
     ],
     [
       "PURRDAT",
@@ -447,6 +515,10 @@
     [
       "QCOM",
       "https://cdn.oku.trade/perps/xyz/QCOM/logo.svg"
+    ],
+    [
+      "RAMP",
+      "https://cdn.oku.trade/perps/xyz/RAMP/logo.png"
     ],
     [
       "RBLX",
@@ -477,8 +549,16 @@
       "https://cdn.oku.trade/perps/xyz/SP500/logo.svg"
     ],
     [
+      "STRIPE",
+      "https://cdn.oku.trade/perps/xyz/STRIPE/logo.svg"
+    ],
+    [
       "STX",
       "https://cdn.oku.trade/perps/xyz/STX/logo.svg"
+    ],
+    [
+      "TENCENT",
+      "https://cdn.oku.trade/perps/xyz/TENCENT/logo.png"
     ],
     [
       "TQQQ",
@@ -487,6 +567,10 @@
     [
       "TTWO",
       "https://cdn.oku.trade/perps/xyz/TTWO/logo.svg"
+    ],
+    [
+      "U",
+      "https://cdn.oku.trade/perps/xyz/U/logo.svg"
     ],
     [
       "UNITREE",
