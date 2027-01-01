@@ -187,6 +187,10 @@
       "https://cdn.oku.trade/perps/io/U/logo.svg"
     ],
     [
+      "UVXY",
+      "https://cdn.oku.trade/perps/io/UVXY/logo.svg"
+    ],
+    [
       "XIAOMI",
       "https://cdn.oku.trade/perps/io/XIAOMI/logo.svg"
     ]
@@ -413,12 +417,20 @@
       "https://cdn.oku.trade/perps/xyz/CBRS/logo.svg"
     ],
     [
+      "COGNITION",
+      "https://cdn.oku.trade/perps/xyz/COGNITION/logo.svg"
+    ],
+    [
       "COHR",
       "https://cdn.oku.trade/perps/xyz/COHR/logo.svg"
     ],
     [
       "COPPER",
       "https://cdn.oku.trade/perps/xyz/COPPER/logo.svg"
+    ],
+    [
+      "CRUSOE",
+      "https://cdn.oku.trade/perps/xyz/CRUSOE/logo.png"
     ],
     [
       "CRWD",
@@ -505,6 +517,10 @@
       "https://cdn.oku.trade/perps/xyz/PANW/logo.svg"
     ],
     [
+      "PERP",
+      "https://cdn.oku.trade/perps/xyz/PERP/logo.svg"
+    ],
+    [
       "POLY",
       "https://cdn.oku.trade/perps/xyz/POLY/logo.png"
     ],
@@ -523,6 +539,10 @@
     [
       "RBLX",
       "https://cdn.oku.trade/perps/xyz/RBLX/logo.svg"
+    ],
+    [
+      "REVOLUT",
+      "https://cdn.oku.trade/perps/xyz/REVOLUT/logo.svg"
     ],
     [
       "SHEIN",
@@ -549,6 +569,10 @@
       "https://cdn.oku.trade/perps/xyz/SP500/logo.svg"
     ],
     [
+      "SSI",
+      "https://cdn.oku.trade/perps/xyz/SSI/logo.jpg"
+    ],
+    [
       "STRIPE",
       "https://cdn.oku.trade/perps/xyz/STRIPE/logo.svg"
     ],
@@ -559,6 +583,10 @@
     [
       "TENCENT",
       "https://cdn.oku.trade/perps/xyz/TENCENT/logo.png"
+    ],
+    [
+      "THINK",
+      "https://cdn.oku.trade/perps/xyz/THINK/logo.png"
     ],
     [
       "TQQQ",
